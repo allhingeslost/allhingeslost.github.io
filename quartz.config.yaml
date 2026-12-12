@@ -235,7 +235,7 @@ plugins:
     options:
       links:
         GitHub: https://github.com/allhingeslost
-        Discord Community: https://discord.gg/2Gd7gMvTk2
+        Discord: https://discord.gg/2Gd7gMvTk2
   - source: "@quartz-community/recent-notes"
     enabled: true
     options:
