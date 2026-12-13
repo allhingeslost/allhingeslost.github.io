@@ -1,0 +1,21 @@
+{
+  "dateFormat": "yyyy-MM-dd'T'HH:mm",
+  "enableCreateTime": true,
+  "headerUpdated": "updated",
+  "headerCreated": "created",
+  "minMinutesBetweenSaves": 1,
+  "ignoreGlobalFolder": [],
+  "ignoreCreatedFolder": [],
+  "enableExperimentalHash": false,
+  "fileHashMap": {
+    "notes/Awesome stuff for devs.md": "a62173ca1eae49a09208d21ca6f89fbd88b4d4dd1eab2a322c0bb7f793e462d6",
+    "journal/index.md": "277da9b35397a1e61fdc7786ad9a4a079f3844a38c78de8e5a710517f345ffaf",
+    "index.md": "a2de33dfa031ce8876e2977bb0d75378a365ffd67de6e10ddef834c91bfde6e4",
+    "posts/the-cloud-should-be-a-single-programmable-computer.md": "4aec438a34da57e50d4751688b322861ab2c96840e0c199f6879bc54c9b08fee",
+    "notes/installing-winget-on-windows-11-ltsc.md": "09711181b85844c9a5865e4c303fe259cdc7ec5e870e2bd2e119af1f7e1780fe",
+    "templates/fragment.md": "c158a7ce5eec08259d77588e8f8952ecd016093f397c2c5303360b2e2f0e700b",
+    "fragments/the-zen-of-slopper.md": "eb481a4c849460faed504c476acf94e40f4dd37351b0ba017c05dd1f5253a8cd",
+    "fragments/state-machine-of-cannibal-capitalism.md": "978a65fbb41b041228200828c961263d8cef1d4b13d4cd396ae11dd787d5d9a9",
+    "notes/dpmo-bench.md": "6193183d00e7e7cf9c2bb2a9ef65fc468a63c9f2f8f71dcd3de988d90b0d2a46"
+  }
+}
