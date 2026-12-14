@@ -4,9 +4,7 @@ node_modules
 public
 prof
 tsconfig.tsbuildinfo
-**/.obsidian/workspace*.json
-**/.obsidian/cache
-**/.obsidian/*.cache
+.obsidian
 .quartz-cache
 private/
 .replit
