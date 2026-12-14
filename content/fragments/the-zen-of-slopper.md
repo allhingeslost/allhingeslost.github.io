@@ -6,7 +6,6 @@ tags:
   - fragment
 draft: false
 created: 2026-09-20T14:43
-updated: 2026-11-12T15:12
 ---
 Syntax is an illusion. 
 the binary is eternal.  
