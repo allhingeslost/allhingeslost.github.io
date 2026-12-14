@@ -1,0 +1,23 @@
+{
+  "foam.files.include": [
+    "content/**/*"
+  ],
+  "foam.files.newNotePath": "currentDir",
+  "foam.edit.linkReferenceDefinitions": "off",
+  "[markdown]": {
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": false
+    },
+    "editor.quickSuggestionsDelay": 100,
+    "editor.wordWrap": "on",
+    "editor.lineNumbers": "off",
+    "editor.minimap.enabled": false,
+    "editor.renderWhitespace": "none"
+  },
+  "markdown.preview.breaks": true,
+  "markdown.copyFiles.destination": {
+    "/content/**/*": "/content/assets/${unixTime}-${fileName}"
+  }
+}
