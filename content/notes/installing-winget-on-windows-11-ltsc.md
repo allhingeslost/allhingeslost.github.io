@@ -8,7 +8,6 @@ tags:
   - windows-11-ltsc
 draft: false
 created: 2025-12-31T16:30
-updated: 2026-03-25T13:27
 ---
 This guide provides step-by-step instructions for installing the Windows Package Manager (WinGet) on Windows 11 LTSC.
 
